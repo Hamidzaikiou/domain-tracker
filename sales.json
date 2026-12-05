@@ -1,5 +1,341 @@
 [
     {
+        "domain": "smartly.ai",
+        "price": "4,200 USD",
+        "date": "2026-12-04",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "dataify.ai",
+        "price": "27,000 USD",
+        "date": "2026-11-23",
+        "venue": "Atom"
+    },
+    {
+        "domain": "metapoint.ai",
+        "price": "2,500 USD",
+        "date": "2026-11-25",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "apexify.org",
+        "price": "800 USD",
+        "date": "2026-11-28",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "primetech.org",
+        "price": "6,800 USD",
+        "date": "2026-11-20",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "hyperify.dev",
+        "price": "800 USD",
+        "date": "2026-11-23",
+        "venue": "Atom"
+    },
+    {
+        "domain": "pulsedesk.io",
+        "price": "48,000 USD",
+        "date": "2026-12-01",
+        "venue": "Atom"
+    },
+    {
+        "domain": "metacore.co",
+        "price": "12,000 USD",
+        "date": "2026-11-30",
+        "venue": "Atom"
+    },
+    {
+        "domain": "peakly.com",
+        "price": "18,500 USD",
+        "date": "2026-12-03",
+        "venue": "Atom"
+    },
+    {
+        "domain": "quantumpay.net",
+        "price": "12,000 USD",
+        "date": "2026-11-24",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "synthbase.com",
+        "price": "9,500 USD",
+        "date": "2026-11-25",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "zenstack.net",
+        "price": "12,000 USD",
+        "date": "2026-12-05",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "smartwave.ai",
+        "price": "18,500 USD",
+        "date": "2026-11-29",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "stellarly.net",
+        "price": "800 USD",
+        "date": "2026-11-28",
+        "venue": "Atom"
+    },
+    {
+        "domain": "novanet.org",
+        "price": "35,000 USD",
+        "date": "2026-11-20",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "nextpay.net",
+        "price": "1,500 USD",
+        "date": "2026-12-04",
+        "venue": "Atom"
+    },
+    {
+        "domain": "quantumlab.ai",
+        "price": "1,500 USD",
+        "date": "2026-12-01",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "alphawave.co",
+        "price": "48,000 USD",
+        "date": "2026-12-05",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "vectorvault.io",
+        "price": "2,500 USD",
+        "date": "2026-12-04",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "zenhub.org",
+        "price": "4,200 USD",
+        "date": "2026-12-02",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "synthstack.ai",
+        "price": "18,500 USD",
+        "date": "2026-11-29",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "fluxhq.io",
+        "price": "4,200 USD",
+        "date": "2026-12-02",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "primepulse.dev",
+        "price": "18,500 USD",
+        "date": "2026-11-25",
+        "venue": "Atom"
+    },
+    {
+        "domain": "synthbase.org",
+        "price": "12,000 USD",
+        "date": "2026-12-04",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "vertexpay.com",
+        "price": "48,000 USD",
+        "date": "2026-12-02",
+        "venue": "Atom"
+    },
+    {
+        "domain": "zencore.com",
+        "price": "65,000 USD",
+        "date": "2026-11-28",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "fluxshield.com",
+        "price": "800 USD",
+        "date": "2026-11-25",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "aibase.com",
+        "price": "9,500 USD",
+        "date": "2026-12-03",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "zenithdesk.org",
+        "price": "65,000 USD",
+        "date": "2026-11-25",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "metapoint.co",
+        "price": "18,500 USD",
+        "date": "2026-11-21",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "primehub.io",
+        "price": "27,000 USD",
+        "date": "2026-11-28",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "quantumsync.co",
+        "price": "27,000 USD",
+        "date": "2026-12-02",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "pulsebox.io",
+        "price": "1,500 USD",
+        "date": "2026-12-02",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "dataware.co",
+        "price": "48,000 USD",
+        "date": "2026-12-05",
+        "venue": "Atom"
+    },
+    {
+        "domain": "cloudbase.dev",
+        "price": "12,000 USD",
+        "date": "2026-11-20",
+        "venue": "Atom"
+    },
+    {
+        "domain": "smartlab.io",
+        "price": "48,000 USD",
+        "date": "2026-11-20",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "apexlabs.org",
+        "price": "2,500 USD",
+        "date": "2026-11-25",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "nexusvault.ai",
+        "price": "6,800 USD",
+        "date": "2026-11-29",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "swiftbase.net",
+        "price": "48,000 USD",
+        "date": "2026-11-30",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "smartpay.dev",
+        "price": "27,000 USD",
+        "date": "2026-12-03",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "swiftbase.io",
+        "price": "48,000 USD",
+        "date": "2026-12-04",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "vectorpoint.com",
+        "price": "4,200 USD",
+        "date": "2026-11-24",
+        "venue": "Atom"
+    },
+    {
+        "domain": "stellarlab.io",
+        "price": "2,500 USD",
+        "date": "2026-11-21",
+        "venue": "Atom"
+    },
+    {
+        "domain": "pulsewave.ai",
+        "price": "35,000 USD",
+        "date": "2026-12-04",
+        "venue": "Atom"
+    },
+    {
+        "domain": "zenithpoint.ai",
+        "price": "6,800 USD",
+        "date": "2026-11-29",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "dataify.dev",
+        "price": "2,500 USD",
+        "date": "2026-12-02",
+        "venue": "Atom"
+    },
+    {
+        "domain": "zenithnet.org",
+        "price": "800 USD",
+        "date": "2026-12-01",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "smarthub.com",
+        "price": "6,800 USD",
+        "date": "2026-11-23",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "swifthq.net",
+        "price": "6,800 USD",
+        "date": "2026-11-23",
+        "venue": "Atom"
+    },
+    {
+        "domain": "vectorstack.io",
+        "price": "27,000 USD",
+        "date": "2026-11-24",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "novaify.com",
+        "price": "35,000 USD",
+        "date": "2026-12-03",
+        "venue": "Atom"
+    },
+    {
+        "domain": "cyberwave.ai",
+        "price": "6,800 USD",
+        "date": "2026-11-20",
+        "venue": "Afternic"
+    },
+    {
+        "domain": "synthpoint.com",
+        "price": "27,000 USD",
+        "date": "2026-12-01",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "metahq.dev",
+        "price": "35,000 USD",
+        "date": "2026-11-29",
+        "venue": "Spaceship"
+    },
+    {
+        "domain": "synthhub.com",
+        "price": "65,000 USD",
+        "date": "2026-11-20",
+        "venue": "Sedo"
+    },
+    {
+        "domain": "peakwave.org",
+        "price": "6,800 USD",
+        "date": "2026-12-05",
+        "venue": "Atom"
+    },
+    {
         "domain": "primehq.com",
         "price": "9,500 USD",
         "date": "2026-11-26",
@@ -1162,341 +1498,5 @@
         "price": "1,500 USD",
         "date": "2026-11-25",
         "venue": "Afternic"
-    },
-    {
-        "domain": "novaify.org",
-        "price": "9,500 USD",
-        "date": "2026-11-20",
-        "venue": "Atom"
-    },
-    {
-        "domain": "fluxpoint.com",
-        "price": "800 USD",
-        "date": "2026-11-16",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "cryptobox.io",
-        "price": "800 USD",
-        "date": "2026-11-24",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "vertextech.com",
-        "price": "27,000 USD",
-        "date": "2026-11-30",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "vectorbase.ai",
-        "price": "65,000 USD",
-        "date": "2026-11-27",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "quantumware.co",
-        "price": "27,000 USD",
-        "date": "2026-11-18",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "quantumlab.org",
-        "price": "18,500 USD",
-        "date": "2026-11-17",
-        "venue": "Atom"
-    },
-    {
-        "domain": "smartify.net",
-        "price": "9,500 USD",
-        "date": "2026-11-24",
-        "venue": "Atom"
-    },
-    {
-        "domain": "quantumbox.dev",
-        "price": "27,000 USD",
-        "date": "2026-11-19",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "peakbox.dev",
-        "price": "800 USD",
-        "date": "2026-11-28",
-        "venue": "Sedo"
-    },
-    {
-        "domain": "pulsecore.org",
-        "price": "6,800 USD",
-        "date": "2026-11-16",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "pulsestack.co",
-        "price": "65,000 USD",
-        "date": "2026-11-16",
-        "venue": "Atom"
-    },
-    {
-        "domain": "zenhq.dev",
-        "price": "4,200 USD",
-        "date": "2026-11-17",
-        "venue": "Sedo"
-    },
-    {
-        "domain": "quantumstack.dev",
-        "price": "9,500 USD",
-        "date": "2026-11-29",
-        "venue": "Sedo"
-    },
-    {
-        "domain": "quantumware.org",
-        "price": "800 USD",
-        "date": "2026-11-18",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "aitech.com",
-        "price": "65,000 USD",
-        "date": "2026-11-20",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "datacore.io",
-        "price": "18,500 USD",
-        "date": "2026-11-24",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "visioncore.ai",
-        "price": "65,000 USD",
-        "date": "2026-11-19",
-        "venue": "Atom"
-    },
-    {
-        "domain": "cloudcore.com",
-        "price": "65,000 USD",
-        "date": "2026-11-26",
-        "venue": "Atom"
-    },
-    {
-        "domain": "datadesk.co",
-        "price": "65,000 USD",
-        "date": "2026-11-15",
-        "venue": "Atom"
-    },
-    {
-        "domain": "stellarshield.org",
-        "price": "1,500 USD",
-        "date": "2026-11-15",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "orbitpay.com",
-        "price": "27,000 USD",
-        "date": "2026-11-19",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "nextvault.org",
-        "price": "12,000 USD",
-        "date": "2026-11-26",
-        "venue": "Atom"
-    },
-    {
-        "domain": "hyperpoint.co",
-        "price": "4,200 USD",
-        "date": "2026-11-21",
-        "venue": "Sedo"
-    },
-    {
-        "domain": "datapulse.co",
-        "price": "27,000 USD",
-        "date": "2026-11-22",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "cyberlab.io",
-        "price": "800 USD",
-        "date": "2026-11-24",
-        "venue": "Sedo"
-    },
-    {
-        "domain": "pulsehub.org",
-        "price": "18,500 USD",
-        "date": "2026-11-18",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "alphawave.org",
-        "price": "18,500 USD",
-        "date": "2026-11-20",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "hyperdesk.ai",
-        "price": "1,500 USD",
-        "date": "2026-11-23",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "nexussync.co",
-        "price": "1,500 USD",
-        "date": "2026-11-20",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "zencore.ai",
-        "price": "12,000 USD",
-        "date": "2026-11-15",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "smartpoint.com",
-        "price": "2,500 USD",
-        "date": "2026-11-14",
-        "venue": "Sedo"
-    },
-    {
-        "domain": "alphabox.org",
-        "price": "6,800 USD",
-        "date": "2026-11-18",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "fluxpoint.ai",
-        "price": "27,000 USD",
-        "date": "2026-11-27",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "fluxnet.ai",
-        "price": "35,000 USD",
-        "date": "2026-11-26",
-        "venue": "Atom"
-    },
-    {
-        "domain": "primepoint.co",
-        "price": "35,000 USD",
-        "date": "2026-11-23",
-        "venue": "Atom"
-    },
-    {
-        "domain": "primewave.com",
-        "price": "65,000 USD",
-        "date": "2026-11-15",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "alphabox.org",
-        "price": "9,500 USD",
-        "date": "2026-11-21",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "fluxsync.co",
-        "price": "27,000 USD",
-        "date": "2026-11-24",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "zenly.com",
-        "price": "48,000 USD",
-        "date": "2026-11-28",
-        "venue": "Sedo"
-    },
-    {
-        "domain": "pulsestack.net",
-        "price": "1,500 USD",
-        "date": "2026-11-28",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "fluxhq.co",
-        "price": "18,500 USD",
-        "date": "2026-11-27",
-        "venue": "Atom"
-    },
-    {
-        "domain": "novaly.com",
-        "price": "2,500 USD",
-        "date": "2026-11-19",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "stellarcore.com",
-        "price": "12,000 USD",
-        "date": "2026-11-19",
-        "venue": "Atom"
-    },
-    {
-        "domain": "orbitlab.ai",
-        "price": "9,500 USD",
-        "date": "2026-11-27",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "orbithub.net",
-        "price": "35,000 USD",
-        "date": "2026-11-24",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "cloudlabs.io",
-        "price": "1,500 USD",
-        "date": "2026-11-17",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "zenithpulse.org",
-        "price": "35,000 USD",
-        "date": "2026-11-29",
-        "venue": "Atom"
-    },
-    {
-        "domain": "cryptodesk.com",
-        "price": "12,000 USD",
-        "date": "2026-11-24",
-        "venue": "Afternic"
-    },
-    {
-        "domain": "fluxware.org",
-        "price": "1,500 USD",
-        "date": "2026-11-16",
-        "venue": "Spaceship"
-    },
-    {
-        "domain": "apexpoint.com",
-        "price": "27,000 USD",
-        "date": "2026-11-19",
-        "venue": "Sedo"
-    },
-    {
-        "domain": "fluxbase.com",
-        "price": "1,500 USD",
-        "date": "2026-11-27",
-        "venue": "Atom"
-    },
-    {
-        "domain": "quantumstack.com",
-        "price": "27,000 USD",
-        "date": "2026-11-23",
-        "venue": "Atom"
-    },
-    {
-        "domain": "cryptolab.dev",
-        "price": "2,500 USD",
-        "date": "2026-11-28",
-        "venue": "Sedo"
-    },
-    {
-        "domain": "peakware.org",
-        "price": "4,200 USD",
-        "date": "2026-11-16",
-        "venue": "Atom"
-    },
-    {
-        "domain": "nextflow.io",
-        "price": "6,800 USD",
-        "date": "2026-11-24",
-        "venue": "Atom"
     }
 ]
